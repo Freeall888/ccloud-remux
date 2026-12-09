@@ -1,0 +1,12 @@
+{
+  "name": "ccloud-remux",
+  "version": "1.0.0",
+  "description": "MKV to MP4 remux server for CCloud TV app",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
